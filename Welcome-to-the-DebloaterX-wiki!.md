@@ -1,4 +1,3 @@
-# Welcome to the DebloaterX wiki!
 ## Debloater for Android users
 #### Done by @Hex_101 @XDA
 
