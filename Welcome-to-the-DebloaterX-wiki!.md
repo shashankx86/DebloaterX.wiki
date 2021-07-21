@@ -1,4 +1,4 @@
-## Debloater for Android users
+# Debloater for Android users [NoRoot]
 #### Done by @Hex_101 @XDA
 
 
@@ -29,7 +29,7 @@ Its basically automated debloater script for android to debloat your device and 
 ```
 
 #### Enable USB Debugging
-```
+```bash
  If samsung
  
  open settings > go to the about device > then click on the software info
@@ -42,7 +42,7 @@ Its basically automated debloater script for android to debloat your device and 
 </div>
 
 
-```
+```bash
  If redmi
 
  > open settings
