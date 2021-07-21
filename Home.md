@@ -5,8 +5,9 @@
 
 Prerequisites:
 ```bash
-Disable "App Vault", "Swipe up for google", "Wallpaper Carousel", "Find Device", "Mi Sync"
-(Don't confuse Mi Sync and Google Sync though)
+> Disable "App Vault", "Swipe up for google", "Wallpaper Carousel", "Find Device", "Mi Sync"
+> most important thing "brain"
+> (Don't confuse Mi Sync and Google Sync though)
 ```
 
 ## Support ROMs: MiUi, Realme stock, Samsung stock, Gapps
